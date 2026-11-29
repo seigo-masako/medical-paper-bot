@@ -1,45 +1,5 @@
 {
   "reported_pmids": {
-    "42190146": {
-      "title": "Comparative Study of Sporadic and Immune Checkpoint Inhibitor-Related Forms of Myasthenia Gravis-Myositis Overlap Syndrome.",
-      "reported_at": "2026-05-31T22:59:44.771900"
-    },
-    "42202243": {
-      "title": "Vamorolone for Duchenne Muscular Dystrophy: A Cross-Trial Efficacy Comparison With Classic Corticosteroids From the FOR-DMD Trial.",
-      "reported_at": "2026-05-31T22:59:44.771900"
-    },
-    "42190145": {
-      "title": "A Validated Prognostic Score for Time to Loss of Ambulation in Patients With Duchenne Muscular Dystrophy.",
-      "reported_at": "2026-05-31T22:59:44.771900"
-    },
-    "42214042": {
-      "title": "Diagnostic Revision From Primary Lateral Sclerosis to Amyotrophic Lateral Sclerosis: A Cohort Study.",
-      "reported_at": "2026-05-31T22:59:44.771900"
-    },
-    "42178495": {
-      "title": "Optimizing Care for Growth and Puberty in Duchenne Muscular Dystrophy: A Survey of Clinical Practice in the OPTIMIZE DMD Consortium.",
-      "reported_at": "2026-05-31T22:59:44.771900"
-    },
-    "42089150": {
-      "title": "Characteristics of Unsuccessful Recanalization Following Endovascular Thrombectomy: Cohort Study (EVATRISP Collaboration).",
-      "reported_at": "2026-06-01T23:27:05.453641"
-    },
-    "42208712": {
-      "title": "Acute ischemic stroke trends in Slovenia, 2015-2022: declining admissions, rising reperfusion, uneven gains.",
-      "reported_at": "2026-06-01T23:27:05.453641"
-    },
-    "41979451": {
-      "title": "Endovascular Thrombectomy in Patients With Largest Baseline Infarcts (ASPECTS 0-2): An Ancillary Analysis of the LASTE Trial.",
-      "reported_at": "2026-06-01T23:27:05.453641"
-    },
-    "41906875": {
-      "title": "Cerebral Edema in Patients With Large Ischemic Core After Thrombectomy: A Secondary Analysis of SELECT2 Randomized Trial.",
-      "reported_at": "2026-06-01T23:27:05.453641"
-    },
-    "42002243": {
-      "title": "Global inequities and strategies for expanding access to reperfusion therapies in acute ischemic stroke: A focus on low- and middle-income countries.",
-      "reported_at": "2026-06-01T23:27:05.453641"
-    },
     "42208563": {
       "title": "Comparison of [18F]flortaucipir and [18F]MK6240 for the detection of tau pathology in Alzheimer's disease (HEAD): a multicentre, prospective, cross-sectional, within-participant study.",
       "reported_at": "2026-06-02T23:46:09.326458"
@@ -3067,6 +3027,26 @@
     "43085603": {
       "title": "Mechanistic Insights Into Exercise-Driven Stroke Rehabilitation for Post-Stroke Behavioral and Functional Recovery: Integrating Preclinical and Clinical Evidence.",
       "reported_at": "2026-11-27T03:56:05.175920"
+    },
+    "43104703": {
+      "title": "Combination Antiretroviral Therapy in Amyotrophic Lateral Sclerosis Targeting HML-2: Non-randomized Clinical Trial.",
+      "reported_at": "2026-11-29T02:48:40.465321"
+    },
+    "43074746": {
+      "title": "Consensus-Based Diagnostic Criteria for Parsonage-Turner Syndrome/Neuralgic Amyotrophy: A Modified Delphi Study.",
+      "reported_at": "2026-11-29T02:48:40.465321"
+    },
+    "43103435": {
+      "title": "Diagnosis and management of facioscapulohumeral muscular dystrophy.",
+      "reported_at": "2026-11-29T02:48:40.465321"
+    },
+    "43100034": {
+      "title": "Survival Benefit and Treatment Patterns of Edaravone-Treated People With Amyotrophic Lateral Sclerosis in the ALS/MND Natural History Consortium.",
+      "reported_at": "2026-11-29T02:48:40.465321"
+    },
+    "43104715": {
+      "title": "Intraindividual Fluctuations of Neurofilament Light Chain in Amyotrophic Lateral Sclerosis: Implications for Repeated Measurements.",
+      "reported_at": "2026-11-29T02:48:40.465321"
     }
   }
 }
