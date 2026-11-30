@@ -1,25 +1,5 @@
 {
   "reported_pmids": {
-    "42208563": {
-      "title": "Comparison of [18F]flortaucipir and [18F]MK6240 for the detection of tau pathology in Alzheimer's disease (HEAD): a multicentre, prospective, cross-sectional, within-participant study.",
-      "reported_at": "2026-06-02T23:46:09.326458"
-    },
-    "42208562": {
-      "title": "Alzheimer's disease neuropathology plasma biomarkers and cognition in midlife: a community-based cohort study.",
-      "reported_at": "2026-06-02T23:46:09.326458"
-    },
-    "42216479": {
-      "title": "Evidence for direct and sleep-moderated relationships between aquaporin-4 genetic variants and Alzheimer's disease phenotypes.",
-      "reported_at": "2026-06-02T23:46:09.326458"
-    },
-    "42216470": {
-      "title": "Sleep-like slow waves during resting-state: A promising EEG biomarker of amyloid and neurodegeneration in preclinical Alzheimer's disease.",
-      "reported_at": "2026-06-02T23:46:09.326458"
-    },
-    "41865758": {
-      "title": "Efficacy and safety of oral semaglutide 14 mg (flexible dose) in early-stage symptomatic Alzheimer's disease (evoke and evoke+): two phase 3, randomised, placebo-controlled trials.",
-      "reported_at": "2026-06-02T23:46:09.326458"
-    },
     "42208564": {
       "title": "Efficacy and safety of intravenous prasinezumab in individuals with early-stage Parkinson's disease on stable symptomatic monotherapy (PADOVA): a phase 2b, multicentre, randomised, double-blind, placebo-controlled study.",
       "reported_at": "2026-06-03T23:42:52.578947"
@@ -3047,6 +3027,26 @@
     "43104715": {
       "title": "Intraindividual Fluctuations of Neurofilament Light Chain in Amyotrophic Lateral Sclerosis: Implications for Repeated Measurements.",
       "reported_at": "2026-11-29T02:48:40.465321"
+    },
+    "43078407": {
+      "title": "Patients Meeting CHOICE-2 Criteria and Coded Intra-Arterial Thrombolysis in a United States Thrombectomy Sample: Identification Using Administrative Proxies.",
+      "reported_at": "2026-11-30T03:08:51.462993"
+    },
+    "43078408": {
+      "title": "Ischemic Stroke Guidelines in Latin America: A Systematic AGREE II Appraisal.",
+      "reported_at": "2026-11-30T03:08:51.462993"
+    },
+    "42962168": {
+      "title": "Maternal and Fetal Safety Outcomes of Thrombolytics for Ischemic Stroke in Pregnancy: A Systematic Review and Aggregated Case Series.",
+      "reported_at": "2026-11-30T03:08:51.462993"
+    },
+    "42678032": {
+      "title": "Catheter-Directed Thrombolysis in Intermediate-High-Risk Pulmonary Embolism.",
+      "reported_at": "2026-11-30T03:08:51.462993"
+    },
+    "42906070": {
+      "title": "Early Rhythm Control vs Usual Care After Acute Ischemic Stroke in Patients With Atrial Fibrillation.",
+      "reported_at": "2026-11-30T03:08:51.462993"
     }
   }
 }
