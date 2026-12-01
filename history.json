@@ -1,25 +1,5 @@
 {
   "reported_pmids": {
-    "42208564": {
-      "title": "Efficacy and safety of intravenous prasinezumab in individuals with early-stage Parkinson's disease on stable symptomatic monotherapy (PADOVA): a phase 2b, multicentre, randomised, double-blind, placebo-controlled study.",
-      "reported_at": "2026-06-03T23:42:52.578947"
-    },
-    "41848292": {
-      "title": "Association between Plasma P-tau217 and Alzheimer's Copathology and Cognitive Decline in Parkinson's Disease.",
-      "reported_at": "2026-06-03T23:42:52.578947"
-    },
-    "42222994": {
-      "title": "Transcranial Pulse Stimulation Enhances Dexterity in Parkinson's Disease: A Randomized Sham-Controlled Trial.",
-      "reported_at": "2026-06-03T23:42:52.578947"
-    },
-    "42206679": {
-      "title": "Observations on an Open-Label Phase 1/2 Dopamine Gene Therapy Trial (OXB-102/Axo-Lenti-PD) in People with Parkinson's Disease.",
-      "reported_at": "2026-06-03T23:42:52.578947"
-    },
-    "42233393": {
-      "title": "Development and Validation of the 3PDQ: A Self-Reported Questionnaire for Diagnosing Primary Pain in Parkinson's Disease.",
-      "reported_at": "2026-06-03T23:42:52.578947"
-    },
     "42227311": {
       "title": "Long-term prognosis of pharmacotherapy in newly diagnosed focal epilepsy patients and the predictive value of baseline seizure timing: A prospective cohort study.",
       "reported_at": "2026-06-04T23:09:24.638744"
@@ -3047,6 +3027,26 @@
     "42906070": {
       "title": "Early Rhythm Control vs Usual Care After Acute Ischemic Stroke in Patients With Atrial Fibrillation.",
       "reported_at": "2026-11-30T03:08:51.462993"
+    },
+    "43077653": {
+      "title": "Stage-Dependent Associations of Amyloid Pathology and White Matter Hyperintensities With Cognitive Decline Across the Clinical Continuum.",
+      "reported_at": "2026-12-01T10:24:56.511064"
+    },
+    "43094361": {
+      "title": "Longitudinal trajectories of plasma biomarkers, amyloid-β burden and cognitive decline in Alzheimer's disease.",
+      "reported_at": "2026-12-01T10:24:56.511064"
+    },
+    "43110820": {
+      "title": "Diffusion tensor imaging characterization of global white matter microstructure across cerebrovascular and neurodegenerative diseases.",
+      "reported_at": "2026-12-01T10:24:56.511064"
+    },
+    "43077654": {
+      "title": "Neuropathologic Correlates of Cognitive Decline in Community-Dwelling Elders Who Die as Centenarians.",
+      "reported_at": "2026-12-01T10:24:56.511064"
+    },
+    "43084645": {
+      "title": "Multiplex proteomics of cerebrospinal fluid reveals markers of clinical and neuropathological heterogeneity in Lewy body dementia.",
+      "reported_at": "2026-12-01T10:24:56.511064"
     }
   }
 }
