@@ -1,25 +1,5 @@
 {
   "reported_pmids": {
-    "42227311": {
-      "title": "Long-term prognosis of pharmacotherapy in newly diagnosed focal epilepsy patients and the predictive value of baseline seizure timing: A prospective cohort study.",
-      "reported_at": "2026-06-04T23:09:24.638744"
-    },
-    "42234954": {
-      "title": "Rural-Urban Disparities in Epilepsy Outcomes in the United States.",
-      "reported_at": "2026-06-04T23:09:24.638744"
-    },
-    "42220249": {
-      "title": "Are comorbid sleep disorders associated with higher risk for sudden unexpected death in epilepsy? Observations from a Canadian epilepsy clinic.",
-      "reported_at": "2026-06-04T23:09:24.638744"
-    },
-    "42233975": {
-      "title": "Comparison of volume- and surface-based magnetic resonance imaging morphometry algorithms in the detection of focal cortical dysplasia.",
-      "reported_at": "2026-06-04T23:09:24.638744"
-    },
-    "42227679": {
-      "title": "Neurodevelopmental trajectories and clinical outcomes following ultra-early epilepsy surgery in infants: A matched cohort study.",
-      "reported_at": "2026-06-04T23:09:24.638744"
-    },
     "42208560": {
       "title": "Efficacy and safety of a bodyweight-adjusted higher dose of ocrelizumab in relapsing (MUSETTE) and primary progressive (GAVOTTE) multiple sclerosis: two multicentre, randomised, double-blind, parallel-group phase 3b trials.",
       "reported_at": "2026-06-05T23:08:15.981191"
@@ -3047,6 +3027,26 @@
     "43084645": {
       "title": "Multiplex proteomics of cerebrospinal fluid reveals markers of clinical and neuropathological heterogeneity in Lewy body dementia.",
       "reported_at": "2026-12-01T10:24:56.511064"
+    },
+    "43107780": {
+      "title": "Utility of DOPA Decarboxylase as a Biomarker for Lewy Body Disorders.",
+      "reported_at": "2026-12-02T17:14:25.594610"
+    },
+    "43095792": {
+      "title": "Basal forebrain atrophy links short-latency afferent inhibition to cognition in Parkinson's disease.",
+      "reported_at": "2026-12-02T17:14:25.594610"
+    },
+    "43098668": {
+      "title": "Progressive Supranuclear Palsy-Type Co-Pathology in Synucleinopathies.",
+      "reported_at": "2026-12-02T17:14:25.594610"
+    },
+    "43108575": {
+      "title": "Clinical and Molecular Spectrum of Ultra-Rare Forms of Childhood-Onset Autosomal Recessive Hereditary Spastic Paraplegia.",
+      "reported_at": "2026-12-02T17:14:25.594610"
+    },
+    "43113344": {
+      "title": "Genetic Identification and Implication of RHOT1 and RHOT2 Variants in Dystonia.",
+      "reported_at": "2026-12-02T17:14:25.594610"
     }
   }
 }
