@@ -1,25 +1,5 @@
 {
   "reported_pmids": {
-    "42220255": {
-      "title": "Predictors of response to biofeedback-assisted relaxation for migraine: An exploratory analysis.",
-      "reported_at": "2026-06-06T23:02:48.190870"
-    },
-    "42226566": {
-      "title": "Quantitative Sensory Testing Identifies Altered Thermal and Pain Processing in Trigeminal Neuralgia.",
-      "reported_at": "2026-06-06T23:02:48.190870"
-    },
-    "42244176": {
-      "title": "Diagnostic tests and headache misdiagnoses in individuals with resistant and refractory migraine - data from the REFINE study.",
-      "reported_at": "2026-06-06T23:02:48.190870"
-    },
-    "42237864": {
-      "title": "Achieving International Headache Society-aspired optimal migraine control in fremanezumab-treated patients: A post-hoc analysis of a real-world, prospective study from the GRASP study group.",
-      "reported_at": "2026-06-06T23:02:48.190870"
-    },
-    "42240073": {
-      "title": "Chemogenetic inhibition of Grpr- and/or Npff-expressing spinal neurons in mice suppresses chloroquine-evoked itch but not signs of mechanical allodynia in a neuropathic pain model.",
-      "reported_at": "2026-06-06T23:02:48.190870"
-    },
     "41932827": {
       "title": "Effect of Capsaicin (8%) Topical System on Sensory Function in Patients With Diabetic Peripheral Neuropathy: Analysis of the PACE Study.",
       "reported_at": "2026-06-07T23:04:39.361698"
@@ -3047,6 +3027,22 @@
     "42684248": {
       "title": "Influenza Vaccine Effectiveness and Safety for the 2026-2027 Respiratory Season.",
       "reported_at": "2026-12-03T21:20:05.495211"
+    },
+    "43051188": {
+      "title": "Application of the 2024 McDonald multiple sclerosis criteria in the international Acute Optic Neuritis Network (ACON): a cross-sectional cohort study.",
+      "reported_at": "2026-12-04T10:55:41.206296"
+    },
+    "43133846": {
+      "title": "Treatment for Multiple Sclerosis and Neuromyelitis Optica Spectrum Disorder in Africa: From Availability to Real-World Use.",
+      "reported_at": "2026-12-04T10:55:41.206296"
+    },
+    "43111802": {
+      "title": "Comparative Infection Risk of Disease-Modifying Therapies in Multiple Sclerosis.",
+      "reported_at": "2026-12-04T10:55:41.206296"
+    },
+    "43121124": {
+      "title": "Fetal growth restriction-related brain developmental compromises and implications for interventions.",
+      "reported_at": "2026-12-04T10:55:41.206296"
     }
   }
 }
