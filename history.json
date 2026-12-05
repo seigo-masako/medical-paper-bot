@@ -1,25 +1,5 @@
 {
   "reported_pmids": {
-    "41932827": {
-      "title": "Effect of Capsaicin (8%) Topical System on Sensory Function in Patients With Diabetic Peripheral Neuropathy: Analysis of the PACE Study.",
-      "reported_at": "2026-06-07T23:04:39.361698"
-    },
-    "41858211": {
-      "title": "Motor Function and Growth Outcomes With Early Corticosteroid Initiation in Duchenne Muscular Dystrophy: An Adjusted Cross-Trial Comparison.",
-      "reported_at": "2026-06-07T23:04:39.361698"
-    },
-    "41795178": {
-      "title": "Experience Using Efgartigimod to Treat Juvenile Myasthenia Gravis in China: A Multicenter Retrospective Study.",
-      "reported_at": "2026-06-07T23:04:39.361698"
-    },
-    "42237476": {
-      "title": "Five-Year Outcomes With Delandistrogene Moxeparvovec in Patients With Duchenne Muscular Dystrophy: A Phase 1/2a Study.",
-      "reported_at": "2026-06-07T23:04:39.361698"
-    },
-    "41916879": {
-      "title": "Development and Validation of a Deep Learning-Based Facial Weakness Score for Objective Assessment in Facioscapulohumeral Muscular Dystrophy.",
-      "reported_at": "2026-06-07T23:04:39.361698"
-    },
     "42227105": {
       "title": "Diagnostic Yield of Cardiac CT to Detect Cardiac Thrombi in Patients With Acute Ischemic Stroke (AIS of HEARTS).",
       "reported_at": "2026-06-08T23:11:48.219872"
@@ -3043,6 +3023,26 @@
     "43121124": {
       "title": "Fetal growth restriction-related brain developmental compromises and implications for interventions.",
       "reported_at": "2026-12-04T10:55:41.206296"
+    },
+    "43129962": {
+      "title": "Choosing patient-reported outcome measures in migraine: A trial-informed practical framework.",
+      "reported_at": "2026-12-05T03:20:52.071702"
+    },
+    "43122460": {
+      "title": "Involvement of the hypothalamus in interictal sensory processing in migraine.",
+      "reported_at": "2026-12-05T03:20:52.071702"
+    },
+    "43051190": {
+      "title": "Neuropathic pain: advances in diagnosis, mechanisms, and treatment.",
+      "reported_at": "2026-12-05T03:20:52.071702"
+    },
+    "43099916": {
+      "title": "Cardiac Structure and Function in Migraine and Tension-Type Headache. A HUNT Population-Based Study.",
+      "reported_at": "2026-12-05T03:20:52.071702"
+    },
+    "43122445": {
+      "title": "Physical activity patterns and subsequent risk of incident migraine.",
+      "reported_at": "2026-12-05T03:20:52.071702"
     }
   }
 }
