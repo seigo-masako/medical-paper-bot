@@ -1,25 +1,5 @@
 {
   "reported_pmids": {
-    "42227105": {
-      "title": "Diagnostic Yield of Cardiac CT to Detect Cardiac Thrombi in Patients With Acute Ischemic Stroke (AIS of HEARTS).",
-      "reported_at": "2026-06-08T23:11:48.219872"
-    },
-    "42223935": {
-      "title": "Standard-Dose Tenecteplase vs Low-Dose Alteplase for Acute Ischemic Stroke From Large-Vessel Occlusion: A Randomized Clinical Trial.",
-      "reported_at": "2026-06-08T23:11:48.219872"
-    },
-    "42258192": {
-      "title": "Personalized Blood Pressure Targeting After Endovascular Therapy for Acute Ischemic Stroke: A Randomized Clinical Trial.",
-      "reported_at": "2026-06-08T23:11:48.219872"
-    },
-    "42099212": {
-      "title": "Intravenous Tenecteplase Prior to Endovascular Treatment for Ischemic Stroke at 4.5 to 24 Hours: The TNK-PLUS Randomized Clinical Trial.",
-      "reported_at": "2026-06-08T23:11:48.219872"
-    },
-    "41953987": {
-      "title": "Thrombolysis-to-Puncture Time Determines the Differential Effect of Tenecteplase Versus Alteplase in Large Vessel Occlusion.",
-      "reported_at": "2026-06-08T23:11:48.219872"
-    },
     "41215623": {
       "title": "Safety and short-term outcomes of lecanemab for Alzheimer's disease in China: a multicentre study.",
       "reported_at": "2026-06-09T23:18:05.204824"
@@ -3043,6 +3023,26 @@
     "43122445": {
       "title": "Physical activity patterns and subsequent risk of incident migraine.",
       "reported_at": "2026-12-05T03:20:52.071702"
+    },
+    "42684247": {
+      "title": "RSV Immunization Effectiveness and Safety for the 2026-2027 Respiratory Season.",
+      "reported_at": "2026-12-06T02:57:58.639772"
+    },
+    "43051186": {
+      "title": "Safety and efficacy of daily oral edaravone (FNP122) in patients with amyotrophic lateral sclerosis (ADORE): a multicentre, double-blind, phase 3, randomised controlled trial.",
+      "reported_at": "2026-12-06T02:57:58.639772"
+    },
+    "43140270": {
+      "title": "Behavior on the Amyotrophic Lateral Sclerosis-Frontotemporal Dementia Spectrum.",
+      "reported_at": "2026-12-06T02:57:58.639772"
+    },
+    "43138533": {
+      "title": "Effects of Hormone Replacement Therapy on the Risk and Prognosis of Amyotrophic Lateral Sclerosis.",
+      "reported_at": "2026-12-06T02:57:58.639772"
+    },
+    "43134079": {
+      "title": "Median Nerve CMAP Amplitude and Prognosis in Guillain-Barré Syndrome: A Retrospective Cohort Study.",
+      "reported_at": "2026-12-06T02:57:58.639772"
     }
   }
 }
