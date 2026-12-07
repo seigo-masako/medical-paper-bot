@@ -1,25 +1,5 @@
 {
   "reported_pmids": {
-    "41215623": {
-      "title": "Safety and short-term outcomes of lecanemab for Alzheimer's disease in China: a multicentre study.",
-      "reported_at": "2026-06-09T23:18:05.204824"
-    },
-    "42133909": {
-      "title": "The Role of Clinical, Plasma, and Imaging Biomarkers in Assessing Future Dementia Risk in Individuals With Subjective Cognitive Decline.",
-      "reported_at": "2026-06-09T23:18:05.204824"
-    },
-    "41055040": {
-      "title": "Neuronal activity and amyloid-β promote tau seeding in the entorhinal cortex in Alzheimer's disease.",
-      "reported_at": "2026-06-09T23:18:05.204824"
-    },
-    "41184101": {
-      "title": "Sex-dependent effects of maternal high-fat diet during lactation in the offspring of adult THY-Tau22 mice.",
-      "reported_at": "2026-06-09T23:18:05.204824"
-    },
-    "41410687": {
-      "title": "ApoE4 lowers the ptau217 threshold for tau aggregation and spread in an allele dose-dependent manner.",
-      "reported_at": "2026-06-09T23:18:05.204824"
-    },
     "42259665": {
       "title": "Challenges of Pain in Parkinson's Disease: Results from the OCEAN Study.",
       "reported_at": "2026-06-10T23:24:39.047009"
@@ -3043,6 +3023,26 @@
     "43134079": {
       "title": "Median Nerve CMAP Amplitude and Prognosis in Guillain-Barré Syndrome: A Retrospective Cohort Study.",
       "reported_at": "2026-12-06T02:57:58.639772"
+    },
+    "42910430": {
+      "title": "Cause-Specific Endovascular Thrombectomy Time Windows in Basilar Artery Occlusion: ATTENTION Trial Post Hoc Analysis.",
+      "reported_at": "2026-12-07T02:59:28.172548"
+    },
+    "42866880": {
+      "title": "Thrombolysis in the Delayed Treatment Window for Acute Ischemic Stroke: Updated Systematic Review and Meta-Analysis.",
+      "reported_at": "2026-12-07T02:59:28.172548"
+    },
+    "42922436": {
+      "title": "Sleep-Disordered Breathing Is Associated With Adverse Short- and Long-Term Outcomes in Acute Ischemic Stroke and TIA: A Retrospective Cohort Study From the Bern Sleep-Stroke Registry.",
+      "reported_at": "2026-12-07T02:59:28.172548"
+    },
+    "43122375": {
+      "title": "Systematic Review on AI-Based Outcome Prediction in Ischemic Stroke Following Thrombectomy Using CT Imaging.",
+      "reported_at": "2026-12-07T02:59:28.172548"
+    },
+    "42960430": {
+      "title": "ABCD<sup>2</sup> Score and 90-Day Stroke Risk After Transient Neurological Events by Diffusion-Weighted Imaging Positivity: An Analysis of Pooled Data From 3 Studies.",
+      "reported_at": "2026-12-07T02:59:28.172548"
     }
   }
 }
