@@ -1,21 +1,5 @@
 {
   "reported_pmids": {
-    "42284534": {
-      "title": "Application of the 2024 McDonald Criteria in Individuals With Nonspecific Symptoms or Incidental Imaging Findings in a Multicenter Study.",
-      "reported_at": "2026-06-12T23:16:50.367241"
-    },
-    "42267539": {
-      "title": "Spider-MS: an individualized polyhedral prediction of multiple sclerosis prognosis.",
-      "reported_at": "2026-06-12T23:16:50.367241"
-    },
-    "42247653": {
-      "title": "Drivers of Rising Prevalence in Major Motor Neurodegenerative Diseases: Temporal Trends in Sweden and France (2003-2022).",
-      "reported_at": "2026-06-12T23:16:50.367241"
-    },
-    "42252093": {
-      "title": "Septin multimer autoantibodies in severe motor neuropathy mimicking lower motor neuron disease.",
-      "reported_at": "2026-06-12T23:16:50.367241"
-    },
     "42284536": {
       "title": "Plasma CGRP Levels in Migraine: A Registry for Migraine Study.",
       "reported_at": "2026-06-13T23:02:27.676932"
@@ -3043,6 +3027,26 @@
     "43131026": {
       "title": "Thalamic stereoelectroencephalography versus deep brain stimulation: Safety, contact-to-target proximity, and thalamocortical connectivity.",
       "reported_at": "2026-12-09T06:24:58.947140"
+    },
+    "43158571": {
+      "title": "Prognosis of late onset epilepsy: A retrospective longitudinal cohort study.",
+      "reported_at": "2026-12-10T10:08:56.102408"
+    },
+    "43148117": {
+      "title": "Alzheimer Disease Neuroimaging Signature in Older Adults With Epilepsy: Associations With Epilepsy Chronicity, Biomarkers, and Cognition.",
+      "reported_at": "2026-12-10T10:08:56.102408"
+    },
+    "43158290": {
+      "title": "The UMPIRE study: Long-term follow-up results from a first-in-human multicenter trial of bilateral subscalp monitoring for epileptic seizure detection.",
+      "reported_at": "2026-12-10T10:08:56.102408"
+    },
+    "43131023": {
+      "title": "Multimodal excitation-inhibition dynamics across whole-brain and local scales in drug-resistant epilepsy.",
+      "reported_at": "2026-12-10T10:08:56.102408"
+    },
+    "43130412": {
+      "title": "Measuring the frequency, intensity, and burden of antiseizure medication side effects: Validation of the FIBSER-Ep Scales.",
+      "reported_at": "2026-12-10T10:08:56.102408"
     }
   }
 }
