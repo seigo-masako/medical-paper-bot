@@ -1,9 +1,5 @@
 {
   "reported_pmids": {
-    "42284536": {
-      "title": "Plasma CGRP Levels in Migraine: A Registry for Migraine Study.",
-      "reported_at": "2026-06-13T23:02:27.676932"
-    },
     "42286839": {
       "title": "Optimizing Research Operations and Resource Utilization in ALS Care: Insights From the Tofersen Antisense Oligonucleotide Expanded Access Protocol.",
       "reported_at": "2026-06-14T23:08:56.563423"
@@ -3047,6 +3043,26 @@
     "43130412": {
       "title": "Measuring the frequency, intensity, and burden of antiseizure medication side effects: Validation of the FIBSER-Ep Scales.",
       "reported_at": "2026-12-10T10:08:56.102408"
+    },
+    "43162427": {
+      "title": "In vivo discordant change in microglial activation and mitochondrial activity in ageing and Alzheimer's disease.",
+      "reported_at": "2026-12-11T11:23:01.617690"
+    },
+    "42028852": {
+      "title": "Imaging progenitor cell differentiation during CNS remyelination using an MRI gene reporter.",
+      "reported_at": "2026-12-11T11:23:01.617690"
+    },
+    "41789727": {
+      "title": "HDAC6 regulates BACE1 stability and NLRP3 inflammasome activation in Alzheimer's disease.",
+      "reported_at": "2026-12-11T11:23:01.617690"
+    },
+    "43148118": {
+      "title": "Association of Chronic Sinusitis With Stroke and Dementia: Inflammation and CSF Dynamics.",
+      "reported_at": "2026-12-11T11:23:01.617690"
+    },
+    "43145974": {
+      "title": "Enlarged Perivascular Spaces are Associated With Focal Brain Inflammation in Pediatric Multiple Sclerosis.",
+      "reported_at": "2026-12-11T11:23:01.617690"
     }
   }
 }
