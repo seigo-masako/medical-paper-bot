@@ -1,25 +1,5 @@
 {
   "reported_pmids": {
-    "42286839": {
-      "title": "Optimizing Research Operations and Resource Utilization in ALS Care: Insights From the Tofersen Antisense Oligonucleotide Expanded Access Protocol.",
-      "reported_at": "2026-06-14T23:08:56.563423"
-    },
-    "42261056": {
-      "title": "The Flail Limb Syndrome.",
-      "reported_at": "2026-06-14T23:08:56.563423"
-    },
-    "42267908": {
-      "title": "Developmental circuit instability in amyotrophic lateral sclerosis: from hyperexcitability to network collapse.",
-      "reported_at": "2026-06-14T23:08:56.563423"
-    },
-    "42265995": {
-      "title": "Two Patients With Juvenile-Onset, Rapidly Progressive Amyotrophic Lateral Sclerosis Associated With an SOD1 Variant (p.Asp125Gly) With Incomplete Penetrance.",
-      "reported_at": "2026-06-14T23:08:56.563423"
-    },
-    "42260910": {
-      "title": "Monoallelic POLR3A Variants Cause Early-Onset Peripheral Neuropathy.",
-      "reported_at": "2026-06-14T23:08:56.563423"
-    },
     "42285426": {
       "title": "Social Vulnerability Is Not Associated with Three-Month Functional Outcomes After Mechanical Thrombectomy.",
       "reported_at": "2026-06-15T23:45:14.163559"
@@ -3063,6 +3043,26 @@
     "43145974": {
       "title": "Enlarged Perivascular Spaces are Associated With Focal Brain Inflammation in Pediatric Multiple Sclerosis.",
       "reported_at": "2026-12-11T11:23:01.617690"
+    },
+    "43158588": {
+      "title": "Factors Associated With Migraine vs Nonspecific or Tension Headache Diagnosis Among Medicaid Patients: A Retrospective Cohort Study.",
+      "reported_at": "2026-12-12T11:42:48.386920"
+    },
+    "43154169": {
+      "title": "Diagnosis and management of migraine in children and adolescents.",
+      "reported_at": "2026-12-12T11:42:48.386920"
+    },
+    "43156265": {
+      "title": "OnabotulinumtoxinA Injections Targeting the Sphenopalatine Ganglion for Chronic Migraine: A Randomized Clinical Trial.",
+      "reported_at": "2026-12-12T11:42:48.386920"
+    },
+    "43159576": {
+      "title": "Efficacy and safety of cemdomespib in diabetic peripheral neuropathic pain (CYPRESS): a phase 2, randomized, double-blind, placebo-controlled, parallel-group study.",
+      "reported_at": "2026-12-12T11:42:48.386920"
+    },
+    "43165832": {
+      "title": "Peripheral Plasma Calcitonin Gene-Related Peptide as a Biomarker of Erenumab Response in Migraine: A Registry for Migraine Study.",
+      "reported_at": "2026-12-12T11:42:48.386920"
     }
   }
 }
