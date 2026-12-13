@@ -1,25 +1,5 @@
 {
   "reported_pmids": {
-    "42285426": {
-      "title": "Social Vulnerability Is Not Associated with Three-Month Functional Outcomes After Mechanical Thrombectomy.",
-      "reported_at": "2026-06-15T23:45:14.163559"
-    },
-    "42267436": {
-      "title": "Remote Ischemic Postconditioning in Endovascular Thrombectomy for Stroke: The EnTRIPS Randomized Clinical Trial.",
-      "reported_at": "2026-06-15T23:45:14.163559"
-    },
-    "42269124": {
-      "title": "Effectiveness of Immediate Angioplasty or Stenting on Functional Outcomes in Acute Ischemic Stroke With Severe Intracranial Stenosis.",
-      "reported_at": "2026-06-15T23:45:14.163559"
-    },
-    "41895841": {
-      "title": "Impact of an artificial intelligence-driven triage system on workflow and transfer efficiency: stratified analysis of 4548 admissions to four thrombectomy hubs receiving transfers from sixty spokes.",
-      "reported_at": "2026-06-15T23:45:14.163559"
-    },
-    "42133915": {
-      "title": "Safety and Outcomes of Dabigatran Reversal With Idarucizumab Before IV Thrombolysis in Patients With Acute Ischemic Stroke.",
-      "reported_at": "2026-06-15T23:45:14.163559"
-    },
     "42289359": {
       "title": "Brain Metabolic Signatures of Amyloid-β and Tau Pathology in Corticobasal Syndrome: A Multimodal Biomarker Study.",
       "reported_at": "2026-06-16T23:24:19.101057"
@@ -3063,6 +3043,26 @@
     "43165832": {
       "title": "Peripheral Plasma Calcitonin Gene-Related Peptide as a Biomarker of Erenumab Response in Migraine: A Registry for Migraine Study.",
       "reported_at": "2026-12-12T11:42:48.386920"
+    },
+    "42025320": {
+      "title": "The impact of the coronavirus disease 2019 pandemic on the incidence and clinical profiles of Guillain-Barré syndrome in Japan.",
+      "reported_at": "2026-12-13T09:26:21.960063"
+    },
+    "43145893": {
+      "title": "Reduced Circulating γδ T Cells and Altered Checkpoint Expression in Myasthenia Gravis.",
+      "reported_at": "2026-12-13T09:26:21.960063"
+    },
+    "43152665": {
+      "title": "Icerguastat in bulbar-onset amyotrophic lateral sclerosis: an exploratory phase 2 study of safety and biomarkers.",
+      "reported_at": "2026-12-13T09:26:21.960063"
+    },
+    "43159451": {
+      "title": "Targeting potassium chloride cotransporter KCC2 to restore motor neuron function in models of amyotrophic lateral sclerosis.",
+      "reported_at": "2026-12-13T09:26:21.960063"
+    },
+    "43167052": {
+      "title": "Duplication in PABPN1 Is Associated with Childhood-Onset Progressive Ataxia, Peripheral Neuropathy, and Epilepsy.",
+      "reported_at": "2026-12-13T09:26:21.960063"
     }
   }
 }
