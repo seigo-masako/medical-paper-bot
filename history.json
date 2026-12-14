@@ -1,25 +1,5 @@
 {
   "reported_pmids": {
-    "42289359": {
-      "title": "Brain Metabolic Signatures of Amyloid-β and Tau Pathology in Corticobasal Syndrome: A Multimodal Biomarker Study.",
-      "reported_at": "2026-06-16T23:24:19.101057"
-    },
-    "42298873": {
-      "title": "Plasma p-tau217 Versus p-tau181 in Parkinson's Disease: Differential Associations with Alzheimer's Disease-Related Neurostructural Changes and Cognitive Function.",
-      "reported_at": "2026-06-16T23:24:19.101057"
-    },
-    "42302219": {
-      "title": "Cognitive Aging and Brain Health: A Comparison of Super Movers vs Nonsuper Movers.",
-      "reported_at": "2026-06-16T23:24:19.101057"
-    },
-    "42297981": {
-      "title": "Plasma proteomic signatures of cellular aging predict human disease.",
-      "reported_at": "2026-06-16T23:24:19.101057"
-    },
-    "41855851": {
-      "title": "Modeling inter-slice dependencies with temporal graph learning for Alzheimer's disease.",
-      "reported_at": "2026-06-16T23:24:19.101057"
-    },
     "42297980": {
       "title": "Adaptive deep brain stimulation for dynamic gait control in Parkinson's disease: a randomized feasibility trial.",
       "reported_at": "2026-06-17T23:23:34.737345"
@@ -3063,6 +3043,26 @@
     "43167052": {
       "title": "Duplication in PABPN1 Is Associated with Childhood-Onset Progressive Ataxia, Peripheral Neuropathy, and Epilepsy.",
       "reported_at": "2026-12-13T09:26:21.960063"
+    },
+    "43170720": {
+      "title": "Intra-Arterial Cooled Saline During Endovascular Thrombectomy for Acute Ischemic Stroke: A Randomized Clinical Trial.",
+      "reported_at": "2026-12-14T09:50:40.466672"
+    },
+    "43170719": {
+      "title": "Selective Intra-Arterial Cooling With Endovascular Thrombectomy for Acute Ischemic Stroke: The FOCUS Randomized Clinical Trial.",
+      "reported_at": "2026-12-14T09:50:40.466672"
+    },
+    "42667231": {
+      "title": "Pulmonary Vein Isolation Using Pulsed Field Ablation With vs Without Posterior Wall Isolation in Patients With Symptomatic Persistent Atrial Fibrillation: The PIFPAF-PFA Randomized Clinical Trial.",
+      "reported_at": "2026-12-14T09:50:40.466672"
+    },
+    "43147541": {
+      "title": "PCSK9 Inhibitors and Reduced Early Stroke Recurrence in Patients With sICAS: The PIPERS Randomized Clinical Trial.",
+      "reported_at": "2026-12-14T09:50:40.466672"
+    },
+    "43154296": {
+      "title": "Timing of Surgical Intervention and Clinical Outcomes in Spontaneous Intracerebral Hemorrhage: A Bayesian Network Meta-Regression of Randomized Controlled Trials.",
+      "reported_at": "2026-12-14T09:50:40.466672"
     }
   }
 }
