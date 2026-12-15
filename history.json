@@ -1,25 +1,5 @@
 {
   "reported_pmids": {
-    "42297980": {
-      "title": "Adaptive deep brain stimulation for dynamic gait control in Parkinson's disease: a randomized feasibility trial.",
-      "reported_at": "2026-06-17T23:23:34.737345"
-    },
-    "42302222": {
-      "title": "Fecal Microbiota Transplantation in Parkinson Disease: A Systematic Review, Meta-Analysis, and Meta-Regression.",
-      "reported_at": "2026-06-17T23:23:34.737345"
-    },
-    "42271071": {
-      "title": "Dual-target gene therapy in Parkinson's disease: a multicenter phase 1 trial.",
-      "reported_at": "2026-06-17T23:23:34.737345"
-    },
-    "42289838": {
-      "title": "Speech Biomarkers for Quantifying Effects of Subthalamic Deep Brain Stimulation in Parkinson's Disease.",
-      "reported_at": "2026-06-17T23:23:34.737345"
-    },
-    "42297979": {
-      "title": "Activity-dependent adaptive deep brain stimulation improves gait in Parkinson's disease.",
-      "reported_at": "2026-06-17T23:23:34.737345"
-    },
     "41951360": {
       "title": "Epilepsy surgery outcomes and their determinants: a systematic review and individual patient data meta-analysis.",
       "reported_at": "2026-06-18T23:44:31.347953"
@@ -3063,6 +3043,26 @@
     "43154296": {
       "title": "Timing of Surgical Intervention and Clinical Outcomes in Spontaneous Intracerebral Hemorrhage: A Bayesian Network Meta-Regression of Randomized Controlled Trials.",
       "reported_at": "2026-12-14T09:50:40.466672"
+    },
+    "41989867": {
+      "title": "Sex-specific genetic drivers of memory, executive functioning and language in older adults.",
+      "reported_at": "2026-12-15T16:06:49.437016"
+    },
+    "42019008": {
+      "title": "Default mode network failure across the Alzheimer's disease spectrum.",
+      "reported_at": "2026-12-15T16:06:49.437016"
+    },
+    "43181420": {
+      "title": "Microvascular pathology of proteotoxic endothelial signature characterizes progressive supranuclear palsy.",
+      "reported_at": "2026-12-15T16:06:49.437016"
+    },
+    "42010343": {
+      "title": "Neuropathological correlates of age and sex differences in 18F-flortaucipir PET.",
+      "reported_at": "2026-12-15T16:06:49.437016"
+    },
+    "43165834": {
+      "title": "Prognostic Significance of Covert Diffusion-Weighted Imaging-Positive Lesions in Cerebral Autosomal Dominant Arteriopathy With Subcortical Infarcts and Leukoencephalopathy.",
+      "reported_at": "2026-12-15T16:06:49.437016"
     }
   }
 }
