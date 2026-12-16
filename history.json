@@ -1,25 +1,5 @@
 {
   "reported_pmids": {
-    "41951360": {
-      "title": "Epilepsy surgery outcomes and their determinants: a systematic review and individual patient data meta-analysis.",
-      "reported_at": "2026-06-18T23:44:31.347953"
-    },
-    "42287176": {
-      "title": "Multidomain neuropsychiatric outcomes after epilepsy surgery: A systematic review and meta-analysis of depression, psychosis, cognition, and psychosocial adjustment.",
-      "reported_at": "2026-06-18T23:44:31.347953"
-    },
-    "42313378": {
-      "title": "Stage 1 Plus: A phenotype-based framework for rational polytherapy in status epilepticus.",
-      "reported_at": "2026-06-18T23:44:31.347953"
-    },
-    "42299691": {
-      "title": "Mindfulness meditation increases interictal epileptiform discharges in meditation-naïve surgical epilepsy patients.",
-      "reported_at": "2026-06-18T23:44:31.347953"
-    },
-    "42274285": {
-      "title": "Seizure relapse in new onset epilepsy: It is not always drug resistance.",
-      "reported_at": "2026-06-18T23:44:31.347953"
-    },
     "41991325": {
       "title": "Tysabri Observational Program (TOP): long-term safety and effectiveness of natalizumab treatment in relapsing-remitting multiple sclerosis over 15 years.",
       "reported_at": "2026-06-19T22:56:13.364904"
@@ -3063,6 +3043,26 @@
     "43165834": {
       "title": "Prognostic Significance of Covert Diffusion-Weighted Imaging-Positive Lesions in Cerebral Autosomal Dominant Arteriopathy With Subcortical Infarcts and Leukoencephalopathy.",
       "reported_at": "2026-12-15T16:06:49.437016"
+    },
+    "43188645": {
+      "title": "Locus Coeruleus Remodeling in Parkinson's Disease with Subthalamic Nucleus Deep Brain Stimulation.",
+      "reported_at": "2026-12-16T09:42:54.954356"
+    },
+    "43188736": {
+      "title": "Posterior Substantia Nigra Free Water in Parkinson's Disease: A Systematic Review and Meta-Analysis.",
+      "reported_at": "2026-12-16T09:42:54.954356"
+    },
+    "43188737": {
+      "title": "Association of melatonin use with phenoconversion in isolated REM sleep behaviour disorder.",
+      "reported_at": "2026-12-16T09:42:54.954356"
+    },
+    "42945634": {
+      "title": "Feeding dystonia in familial chorea, emphasis on VPS13A disease (chorea-acanthocytosis): Clinical course and a scoping review.",
+      "reported_at": "2026-12-16T09:42:54.954356"
+    },
+    "43186250": {
+      "title": "LARGE-PD genome-wide association study and admixture mapping identify new loci in Parkinson's disease.",
+      "reported_at": "2026-12-16T09:42:54.954356"
     }
   }
 }
