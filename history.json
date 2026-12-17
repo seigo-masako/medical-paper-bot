@@ -1,25 +1,5 @@
 {
   "reported_pmids": {
-    "41991325": {
-      "title": "Tysabri Observational Program (TOP): long-term safety and effectiveness of natalizumab treatment in relapsing-remitting multiple sclerosis over 15 years.",
-      "reported_at": "2026-06-19T22:56:13.364904"
-    },
-    "41871955": {
-      "title": "Migration status, country of origin and long-term outcomes in multiple sclerosis: a Swedish nationwide study.",
-      "reported_at": "2026-06-19T22:56:13.364904"
-    },
-    "42308438": {
-      "title": "Mediation Analysis Between Brain Age, Disease-Modifying Factors, and Disability and Cognitive Performance in Multiple Sclerosis.",
-      "reported_at": "2026-06-19T22:56:13.364904"
-    },
-    "42312812": {
-      "title": "From Marginal to Central: Marginal Zone-like B Cells as Critical Targets in Cladribine-Treated Multiple Sclerosis.",
-      "reported_at": "2026-06-19T22:56:13.364904"
-    },
-    "41638890": {
-      "title": "Brain atrophy rates vary with age in relapsing-remitting multiple sclerosis.",
-      "reported_at": "2026-06-19T22:56:13.364904"
-    },
     "42308437": {
       "title": "Identifying MicroRNA Biomarkers in Idiopathic Intracranial Hypertension: A Pilot Study.",
       "reported_at": "2026-06-20T23:06:57.434062"
@@ -3063,6 +3043,26 @@
     "43186250": {
       "title": "LARGE-PD genome-wide association study and admixture mapping identify new loci in Parkinson's disease.",
       "reported_at": "2026-12-16T09:42:54.954356"
+    },
+    "43184383": {
+      "title": "Seizure recurrence after resective surgery for epilepsy: Clinical and investigational features.",
+      "reported_at": "2026-12-17T02:01:36.058970"
+    },
+    "43185063": {
+      "title": "Anti-seizure medication response in GABA<sub>A</sub> receptor-related epilepsies: A functionally stratified cohort study.",
+      "reported_at": "2026-12-17T02:01:36.058970"
+    },
+    "42951357": {
+      "title": "Mortality, suicidality and deliberate self-harm in functional seizures: systematic review, age-based, sex-based and region-based meta-analyses.",
+      "reported_at": "2026-12-17T02:01:36.058970"
+    },
+    "43194485": {
+      "title": "Time-to-prerandomization seizure count design sufficiently evaluated safety and tolerability conclusions of four phase 3 clinical trials in primary generalized tonic-clonic seizures.",
+      "reported_at": "2026-12-17T02:01:36.058970"
+    },
+    "43197872": {
+      "title": "Glutamatergic neuron-associated adenosine deficits are a feature of human epilepsy and targetable by deep brain stimulation in mice.",
+      "reported_at": "2026-12-17T02:01:36.058970"
     }
   }
 }
