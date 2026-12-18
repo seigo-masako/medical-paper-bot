@@ -1,25 +1,5 @@
 {
   "reported_pmids": {
-    "42308437": {
-      "title": "Identifying MicroRNA Biomarkers in Idiopathic Intracranial Hypertension: A Pilot Study.",
-      "reported_at": "2026-06-20T23:06:57.434062"
-    },
-    "42302223": {
-      "title": "Machine Diagnostics and Machine Phenotyping of Migraine: A HUNT Study.",
-      "reported_at": "2026-06-20T23:06:57.434062"
-    },
-    "42300150": {
-      "title": "Dual-frequency spinal cord stimulation increases responder rates for treatment of neuropathic pain.",
-      "reported_at": "2026-06-20T23:06:57.434062"
-    },
-    "42307589": {
-      "title": "Cortical disinhibition in peripheral neuropathy unveiled by exploratory analysis of spectral alterations in contact heat-evoked potential.",
-      "reported_at": "2026-06-20T23:06:57.434062"
-    },
-    "42302125": {
-      "title": "Sexually dimorphic mediation of experimental post-traumatic headache by orexin receptor signaling.",
-      "reported_at": "2026-06-20T23:06:57.434062"
-    },
     "42322024": {
       "title": "Myasthenia Gravis and Thymoma.",
       "reported_at": "2026-06-21T23:12:16.527363"
@@ -3063,6 +3043,26 @@
     "43197872": {
       "title": "Glutamatergic neuron-associated adenosine deficits are a feature of human epilepsy and targetable by deep brain stimulation in mice.",
       "reported_at": "2026-12-17T02:01:36.058970"
+    },
+    "43191918": {
+      "title": "Spatiotemporal Trajectories of Plasma Biomarkers and Diffusion MRI Metrics in Parkinson Disease.",
+      "reported_at": "2026-12-18T01:13:20.981396"
+    },
+    "43198008": {
+      "title": "Integration of Serum Biomarkers and Spinal Cord Atrophy in Multiple Sclerosis Progression Independent of Relapse Activity.",
+      "reported_at": "2026-12-18T01:13:20.981396"
+    },
+    "43197976": {
+      "title": "Burden of Multiple Sclerosis Across the United States, 1990-2021: A Systematic Analysis for the Global Burden of Disease Study 2021.",
+      "reported_at": "2026-12-18T01:13:20.981396"
+    },
+    "43204813": {
+      "title": "Repurposing GLP-1-Based Therapies for Idiopathic Intracranial Hypertension.",
+      "reported_at": "2026-12-18T01:13:20.981396"
+    },
+    "42971123": {
+      "title": "Real-world evidence of diagnosis, treatment, and disease characteristics among Japanese patients with multiple sclerosis: The Multiple Sclerosis Epidemiological Retrospective Japan (MSERJ) study.",
+      "reported_at": "2026-12-18T01:13:20.981396"
     }
   }
 }
