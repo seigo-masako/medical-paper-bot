@@ -1,25 +1,5 @@
 {
   "reported_pmids": {
-    "42322024": {
-      "title": "Myasthenia Gravis and Thymoma.",
-      "reported_at": "2026-06-21T23:12:16.527363"
-    },
-    "42311084": {
-      "title": "Exploring the Content Validity of Patient-Reported Outcome Measures to Capture the Patient Experience of Becker Muscular Dystrophy.",
-      "reported_at": "2026-06-21T23:12:16.527363"
-    },
-    "41932149": {
-      "title": "Epidemiology, treatment practices, and societal and economic burden of Duchenne muscular dystrophy in Finland: A retrospective register and chart review study.",
-      "reported_at": "2026-06-21T23:12:16.527363"
-    },
-    "42316486": {
-      "title": "The Emotional Experiences of Healthcare Professionals Working in Amyotrophic Lateral Sclerosis: A Systematic Review.",
-      "reported_at": "2026-06-21T23:12:16.527363"
-    },
-    "42321151": {
-      "title": "Comparison of Consumer Smartwatch and Research-Grade Accelerometer-Derived Step Counts in Amyotrophic Lateral Sclerosis.",
-      "reported_at": "2026-06-21T23:12:16.527363"
-    },
     "42314104": {
       "title": "Thrombectomy for Pediatric Large Vessel Occlusion Stroke With Mild Presenting Symptoms.",
       "reported_at": "2026-06-22T23:19:41.367759"
@@ -3063,6 +3043,14 @@
     "42971123": {
       "title": "Real-world evidence of diagnosis, treatment, and disease characteristics among Japanese patients with multiple sclerosis: The Multiple Sclerosis Epidemiological Retrospective Japan (MSERJ) study.",
       "reported_at": "2026-12-18T01:13:20.981396"
+    },
+    "43211018": {
+      "title": "Mechanism-based clinical phenotyping of neuropathic, nociplastic, and mixed neuropathic/nociplastic pain and psychosocial outcomes and intrinsic brain functional connectivity in knee osteoarthritis.",
+      "reported_at": "2026-12-19T01:00:33.713023"
+    },
+    "43197406": {
+      "title": "Disrupted coupling between conditioned pain modulation and blood pressure variability in spinal cord injury.",
+      "reported_at": "2026-12-19T01:00:33.713023"
     }
   }
 }
