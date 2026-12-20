@@ -1,25 +1,5 @@
 {
   "reported_pmids": {
-    "42314104": {
-      "title": "Thrombectomy for Pediatric Large Vessel Occlusion Stroke With Mild Presenting Symptoms.",
-      "reported_at": "2026-06-22T23:19:41.367759"
-    },
-    "42314098": {
-      "title": "Stroke Severity and Functional Benefit of Thrombectomy in Acute M2 Middle Cerebral Artery Occlusion: A Multicenter Cohort Study.",
-      "reported_at": "2026-06-22T23:19:41.367759"
-    },
-    "42312392": {
-      "title": "Ratio of Left Atrial and Ventricular Volume as New Marker of Atrial Cardiopathy and Stroke Risk.",
-      "reported_at": "2026-06-22T23:19:41.367759"
-    },
-    "42312355": {
-      "title": "Study of Antithrombotic Treatment After Intracerebral Hemorrhage-Antiplatelets: A Randomized Trial.",
-      "reported_at": "2026-06-22T23:19:41.367759"
-    },
-    "42308333": {
-      "title": "The translational potential of drug-induced hypothermia in acute ischemic stroke.",
-      "reported_at": "2026-06-22T23:19:41.367759"
-    },
     "42224636": {
       "title": "Longitudinal Change in Blood-Based Biomarkers and the Association With MRI-Measured Neurodegeneration in Cognitively Unimpaired Individuals.",
       "reported_at": "2026-06-23T23:08:58.487360"
@@ -3051,6 +3031,26 @@
     "43197406": {
       "title": "Disrupted coupling between conditioned pain modulation and blood pressure variability in spinal cord injury.",
       "reported_at": "2026-12-19T01:00:33.713023"
+    },
+    "42880190": {
+      "title": "Treatment patterns of oral corticosteroid and nonsteroidal immunosuppressant therapy and clinical outcomes in US patients receiving ravulizumab or eculizumab for generalized myasthenia gravis.",
+      "reported_at": "2026-12-20T00:27:17.360019"
+    },
+    "42896458": {
+      "title": "Data-driven progression trajectories across clinical subtypes of amyotrophic lateral sclerosis.",
+      "reported_at": "2026-12-20T00:27:17.360019"
+    },
+    "42868840": {
+      "title": "A potential biomarker for the efficacy of complement inhibitors in myasthenia gravis.",
+      "reported_at": "2026-12-20T00:27:17.360019"
+    },
+    "43188780": {
+      "title": "Surface EMG Form-Factor Analysis as a Complementary Biomarker in Amyotrophic Lateral Sclerosis.",
+      "reported_at": "2026-12-20T00:27:17.360019"
+    },
+    "42858721": {
+      "title": "Re-treatment of Guillain-Barré syndrome (GBS) in the post-SID-GBS trial era.",
+      "reported_at": "2026-12-20T00:27:17.360019"
     }
   }
 }
