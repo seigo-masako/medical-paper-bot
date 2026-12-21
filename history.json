@@ -1,25 +1,5 @@
 {
   "reported_pmids": {
-    "42224636": {
-      "title": "Longitudinal Change in Blood-Based Biomarkers and the Association With MRI-Measured Neurodegeneration in Cognitively Unimpaired Individuals.",
-      "reported_at": "2026-06-23T23:08:58.487360"
-    },
-    "42308436": {
-      "title": "Clinical Impact and Prognostic Value of Alzheimer Disease Biomarkers in the Very Old.",
-      "reported_at": "2026-06-23T23:08:58.487360"
-    },
-    "42314102": {
-      "title": "Phase 2 Futility Trials in Alzheimer Disease and Mild Cognitive Impairment: A Cohort Analysis of the ADNI Data Set.",
-      "reported_at": "2026-06-23T23:08:58.487360"
-    },
-    "42330435": {
-      "title": "Effect of Parity and β-Amyloid on Cognition and Hippocampal Volume in Postmenopausal Women.",
-      "reported_at": "2026-06-23T23:08:58.487360"
-    },
-    "42322643": {
-      "title": "Diagnostic impact of tau versus amyloid PET in patients with cognitive symptoms.",
-      "reported_at": "2026-06-23T23:08:58.487360"
-    },
     "42314103": {
       "title": "Frequency of Suicidal Ideation and Associations With Autonomic, Motor, and Cognitive Dysfunction in People With REM Sleep Behavior Disorders.",
       "reported_at": "2026-06-24T23:03:07.437316"
@@ -3051,6 +3031,26 @@
     "42858721": {
       "title": "Re-treatment of Guillain-Barré syndrome (GBS) in the post-SID-GBS trial era.",
       "reported_at": "2026-12-20T00:27:17.360019"
+    },
+    "43204811": {
+      "title": "Endovascular Thrombectomy vs Medical Management for Acute Vertebrobasilar Tandem Artery Lesions.",
+      "reported_at": "2026-12-21T00:55:01.439630"
+    },
+    "43191935": {
+      "title": "Endovascular Thrombectomy vs Standard Medical Management for Acute Posterior Cerebral Artery Occlusion Stroke: A Multicenter Registry.",
+      "reported_at": "2026-12-21T00:55:01.439630"
+    },
+    "43190359": {
+      "title": "Endovascular Treatment for Mild Ischemic Stroke With a Target Occlusion.",
+      "reported_at": "2026-12-21T00:55:01.439630"
+    },
+    "43208870": {
+      "title": "Safety of Intravenous Alteplase in Children 29 Days to 6 Years of Age With Acute Ischemic Stroke.",
+      "reported_at": "2026-12-21T00:55:01.439630"
+    },
+    "43198010": {
+      "title": "Thrombotic Events, Hematoma Expansion, and Functional Outcome: A Secondary Analysis of the TICH-2 Randomized Controlled Trial.",
+      "reported_at": "2026-12-21T00:55:01.439630"
     }
   }
 }
