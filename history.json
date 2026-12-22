@@ -1,13 +1,5 @@
 {
   "reported_pmids": {
-    "42314103": {
-      "title": "Frequency of Suicidal Ideation and Associations With Autonomic, Motor, and Cognitive Dysfunction in People With REM Sleep Behavior Disorders.",
-      "reported_at": "2026-06-24T23:03:07.437316"
-    },
-    "42334259": {
-      "title": "Gamma suppression correlates with thalamic stimulation therapeutic response in intractable epilepsy.",
-      "reported_at": "2026-06-24T23:03:07.437316"
-    },
     "42322264": {
       "title": "Insights into ANKRD11-related epilepsy from 163 people.",
       "reported_at": "2026-06-25T23:17:21.622338"
@@ -3051,6 +3043,26 @@
     "43198010": {
       "title": "Thrombotic Events, Hematoma Expansion, and Functional Outcome: A Secondary Analysis of the TICH-2 Randomized Controlled Trial.",
       "reported_at": "2026-12-21T00:55:01.439630"
+    },
+    "43131266": {
+      "title": "Subtle Cognitive Decline Phenotypes and Associations With Biomarkers and Dementia Risk in the Atherosclerosis Risk in Communities Study.",
+      "reported_at": "2026-12-22T03:00:31.960930"
+    },
+    "43197978": {
+      "title": "Association of Mass Spectrometry-Based Plasma Biomarkers With Postmortem Alzheimer Disease Neuropathology.",
+      "reported_at": "2026-12-22T03:00:31.960930"
+    },
+    "43222547": {
+      "title": "White Matter Hyperintensities and Accelerated Poststroke Cognitive Impairment in REGARDS.",
+      "reported_at": "2026-12-22T03:00:31.960930"
+    },
+    "43215470": {
+      "title": "Adaptive hub reorganization distinguishes cognitive preservation from impairment in epilepsy.",
+      "reported_at": "2026-12-22T03:00:31.960930"
+    },
+    "43194706": {
+      "title": "Multimodal semantic knowledge of emotion concepts in frontotemporal dementia.",
+      "reported_at": "2026-12-22T03:00:31.960930"
     }
   }
 }
