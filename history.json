@@ -1,25 +1,5 @@
 {
   "reported_pmids": {
-    "42322264": {
-      "title": "Insights into ANKRD11-related epilepsy from 163 people.",
-      "reported_at": "2026-06-25T23:17:21.622338"
-    },
-    "42322257": {
-      "title": "Paroxysmal slow waves mark ictal networks.",
-      "reported_at": "2026-06-25T23:17:21.622338"
-    },
-    "42334378": {
-      "title": "Aggression in epilepsy and sleep: from historical accounts to brain networks and human behaviour.",
-      "reported_at": "2026-06-25T23:17:21.622338"
-    },
-    "42322241": {
-      "title": "Gut-Brain Axis Modulation by Short-Chain Fatty Acids Exerts Disease-Modifying Effects in a Murine Model of Drug-Resistant Epilepsy.",
-      "reported_at": "2026-06-25T23:17:21.622338"
-    },
-    "42347787": {
-      "title": "Variability in epilepsy polygenic risk prediction across Taiwanese population and clinical cohorts.",
-      "reported_at": "2026-06-25T23:17:21.622338"
-    },
     "42342438": {
       "title": "Chronological ageing and ovarian reserve in MS: insights from anti-Müllerian hormone and disability progression.",
       "reported_at": "2026-06-26T23:04:22.182222"
@@ -3063,6 +3043,18 @@
     "43194706": {
       "title": "Multimodal semantic knowledge of emotion concepts in frontotemporal dementia.",
       "reported_at": "2026-12-22T03:00:31.960930"
+    },
+    "43220099": {
+      "title": "A Biomarker Signature from Erythrocyte Extracellular Vesicles Distinguishes Parkinson's Disease.",
+      "reported_at": "2026-12-23T01:57:10.685226"
+    },
+    "43198007": {
+      "title": "Prevalence and Progression of Nonataxic Signs and Symptoms in Patients With Polyglutamine Spinocerebellar Ataxias.",
+      "reported_at": "2026-12-23T01:57:10.685226"
+    },
+    "43203209": {
+      "title": "Thalamic SEEG findings and selection for thalamic neuromodulation in children and young adults with drug-resistant epilepsy: A multicenter PERC cohort study.",
+      "reported_at": "2026-12-23T01:57:10.685226"
     }
   }
 }
