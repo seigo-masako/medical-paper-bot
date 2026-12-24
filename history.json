@@ -1,17 +1,5 @@
 {
   "reported_pmids": {
-    "42342438": {
-      "title": "Chronological ageing and ovarian reserve in MS: insights from anti-Müllerian hormone and disability progression.",
-      "reported_at": "2026-06-26T23:04:22.182222"
-    },
-    "42320500": {
-      "title": "Epstein-Barr virus and multiple sclerosis: from associations to mechanisms to potential therapies.",
-      "reported_at": "2026-06-26T23:04:22.182222"
-    },
-    "42320701": {
-      "title": "miR-10a-5p Attenuates spinal cord ischemia/reperfusion injury by targeting transforming growth factor beta-activated kinase 1 to suppress Acyl-CoA synthetase long-chain family member 4-mediated ferroptosis in male rats.",
-      "reported_at": "2026-06-26T23:04:22.182222"
-    },
     "42339700": {
       "title": "Identification of a central CGRP circuit for trigeminal V1-mediated migraine-like pain in mice.",
       "reported_at": "2026-06-27T23:00:33.206862"
@@ -3055,6 +3043,26 @@
     "43203209": {
       "title": "Thalamic SEEG findings and selection for thalamic neuromodulation in children and young adults with drug-resistant epilepsy: A multicenter PERC cohort study.",
       "reported_at": "2026-12-23T01:57:10.685226"
+    },
+    "43228704": {
+      "title": "Oxidative stress and neuronal injury in human status epilepticus: A longitudinal biomarker study.",
+      "reported_at": "2026-12-24T02:13:43.465195"
+    },
+    "43210971": {
+      "title": "Recalibrating the QOLIE-31 for functional/dissociative seizures.",
+      "reported_at": "2026-12-24T02:13:43.465195"
+    },
+    "43202509": {
+      "title": "Neuropsychiatric comorbidity burden in pediatric focal cortical dysplasia-related epilepsy.",
+      "reported_at": "2026-12-24T02:13:43.465195"
+    },
+    "43203125": {
+      "title": "Clinical management of individuals with low-grade, epilepsy-associated brain tumors: Expert opinions from a joint task force of the ILAE and the European Reference Network EpiCARE.",
+      "reported_at": "2026-12-24T02:13:43.465195"
+    },
+    "43215664": {
+      "title": "Pathology in resected areas of [<sup>18</sup>F]FDG-PET hypometabolism in pediatric epilepsy patients with focal cortical dysplasia type II.",
+      "reported_at": "2026-12-24T02:13:43.465195"
     }
   }
 }
