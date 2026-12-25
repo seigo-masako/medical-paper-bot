@@ -1,9 +1,5 @@
 {
   "reported_pmids": {
-    "42339700": {
-      "title": "Identification of a central CGRP circuit for trigeminal V1-mediated migraine-like pain in mice.",
-      "reported_at": "2026-06-27T23:00:33.206862"
-    },
     "42363402": {
       "title": "The Use of the Four Square Step Test and the 10-m Walk/Run Test to Determine Fall Risk in Children With Duchenne Muscular Dystrophy.",
       "reported_at": "2026-06-28T23:00:59.010368"
@@ -3063,6 +3059,26 @@
     "43215664": {
       "title": "Pathology in resected areas of [<sup>18</sup>F]FDG-PET hypometabolism in pediatric epilepsy patients with focal cortical dysplasia type II.",
       "reported_at": "2026-12-24T02:13:43.465195"
+    },
+    "43098722": {
+      "title": "Clinical course and risk factors for secondary progression in Japanese multiple sclerosis: the fifth nationwide survey.",
+      "reported_at": "2026-12-25T02:09:14.848983"
+    },
+    "43098720": {
+      "title": "Identifying clinical safety risks in large language models with expert-validated simulation of 10,000 multiple sclerosis presentations.",
+      "reported_at": "2026-12-25T02:09:14.848983"
+    },
+    "43154855": {
+      "title": "Revisiting the effects of exercise training on relapse risk in multiple sclerosis: a systematic review and meta-analysis.",
+      "reported_at": "2026-12-25T02:09:14.848983"
+    },
+    "43224826": {
+      "title": "The retinal vasculature as a window into neurovascular failure in multiple sclerosis.",
+      "reported_at": "2026-12-25T02:09:14.848983"
+    },
+    "43229480": {
+      "title": "Pre-diagnostic Epstein-Barr virus DNA detection and risk of multiple sclerosis.",
+      "reported_at": "2026-12-25T02:09:14.848983"
     }
   }
 }
