@@ -1,13 +1,5 @@
 {
   "reported_pmids": {
-    "42371653": {
-      "title": "Prior Traumatic Brain Injury and Alzheimer Disease Blood Biomarkers.",
-      "reported_at": "2026-06-30T23:10:15.087338"
-    },
-    "42334898": {
-      "title": "Combining post-mortem and neuroimaging measures of brain amyloidosis to accelerate genomic discovery.",
-      "reported_at": "2026-06-30T23:10:15.087338"
-    },
     "42309086": {
       "title": "Safety and efficacy of staged, bilateral magnetic resonance-guided focused ultrasound pallidothalamic tractotomy for motor complications of Parkinson's disease: a prospective, multicentre, single-arm trial.",
       "reported_at": "2026-07-01T23:13:36.861150"
@@ -3051,6 +3043,26 @@
     "43229639": {
       "title": "Transient parabrachial-lateral hypothalamic signalling contributes to persistent cold-selective allodynia.",
       "reported_at": "2026-12-27T01:10:25.944587"
+    },
+    "43237123": {
+      "title": "Outcomes of Witnessed Versus Wake-Up Stroke After Tenecteplase Thrombolysis in the Extended Time Window: A Post Hoc Analysis of the TRACE-III Randomized Clinical Trial.",
+      "reported_at": "2026-12-28T01:56:46.572056"
+    },
+    "43222545": {
+      "title": "Perfusion Imaging in Acute Ischemic Stroke: Pathophysiology, Interpretation, and Clinical Utility.",
+      "reported_at": "2026-12-28T01:56:46.572056"
+    },
+    "43230670": {
+      "title": "Net Water Uptake and Hypoperfusion Intensity Ratio for Hemorrhagic Risk in Postthrombectomy Hyperdense Lesions.",
+      "reported_at": "2026-12-28T01:56:46.572056"
+    },
+    "43051983": {
+      "title": "Extended window thrombolysis (4.5-24 hours) in acute ischaemic stroke: a systematic review and meta-analysis of randomised controlled trials.",
+      "reported_at": "2026-12-28T01:56:46.572056"
+    },
+    "43112527": {
+      "title": "Cerebrovascular Disease and Risk Factors Among Transgender and Gender-Diverse Individuals.",
+      "reported_at": "2026-12-28T01:56:46.572056"
     }
   }
 }
