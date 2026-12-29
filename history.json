@@ -1,17 +1,5 @@
 {
   "reported_pmids": {
-    "42309086": {
-      "title": "Safety and efficacy of staged, bilateral magnetic resonance-guided focused ultrasound pallidothalamic tractotomy for motor complications of Parkinson's disease: a prospective, multicentre, single-arm trial.",
-      "reported_at": "2026-07-01T23:13:36.861150"
-    },
-    "42374795": {
-      "title": "Melanopsin-Mediated Post-Illumination Pupillary Response in Idiopathic Rapid Eye Movement (REM) Sleep Behavior Disorder and Parkinson's Disease.",
-      "reported_at": "2026-07-01T23:13:36.861150"
-    },
-    "42385114": {
-      "title": "Familial Aggregation of Parkinson Disease and Essential Tremor in Early and Late Onset Parkinson Disease Cohorts.",
-      "reported_at": "2026-07-01T23:13:36.861150"
-    },
     "42134111": {
       "title": "Neuromodulation and sudden unexpected death in epilepsy: A systematic review of SUDEP rates across VNS, DBS, and RNS therapies.",
       "reported_at": "2026-07-02T23:04:44.525071"
@@ -3063,6 +3051,18 @@
     "43112527": {
       "title": "Cerebrovascular Disease and Risk Factors Among Transgender and Gender-Diverse Individuals.",
       "reported_at": "2026-12-28T01:56:46.572056"
+    },
+    "43245225": {
+      "title": "Clinical Validation of a Novel Blood Test to Detect Brain Amyloid Pathology.",
+      "reported_at": "2026-12-29T04:07:43.880001"
+    },
+    "43098721": {
+      "title": "Inverse association between dementia and cancer: results of a population-based cohort study.",
+      "reported_at": "2026-12-29T04:07:43.880001"
+    },
+    "43242924": {
+      "title": "Association of prior blood transfusion with cerebral amyloid angiopathy.",
+      "reported_at": "2026-12-29T04:07:43.880001"
     }
   }
 }
