@@ -1,25 +1,5 @@
 {
   "reported_pmids": {
-    "42134111": {
-      "title": "Neuromodulation and sudden unexpected death in epilepsy: A systematic review of SUDEP rates across VNS, DBS, and RNS therapies.",
-      "reported_at": "2026-07-02T23:04:44.525071"
-    },
-    "42390279": {
-      "title": "Systematic review and meta-analysis of lifestyle modification interventions and their impact on seizure reduction and quality of life.",
-      "reported_at": "2026-07-02T23:04:44.525071"
-    },
-    "42390215": {
-      "title": "Vagus nerve stimulation for patients with tuberous sclerosis complex-related drug-resistant epilepsy: A prospective cohort study.",
-      "reported_at": "2026-07-02T23:04:44.525071"
-    },
-    "42359767": {
-      "title": "Acute and Long-Term EEG and seizure characteristics in new onset refractory status epilepticus (NORSE).",
-      "reported_at": "2026-07-02T23:04:44.525071"
-    },
-    "42360174": {
-      "title": "Intermittent fasting with medium-chain triglycerides in drug-resistant epilepsy: A pilot crossover trial.",
-      "reported_at": "2026-07-02T23:04:44.525071"
-    },
     "42384870": {
       "title": "Rituximab versus Ocrelizumab in Newly Diagnosed Relapsing Multiple Sclerosis.",
       "reported_at": "2026-07-03T23:00:18.881764"
@@ -3063,6 +3043,22 @@
     "43242924": {
       "title": "Association of prior blood transfusion with cerebral amyloid angiopathy.",
       "reported_at": "2026-12-29T04:07:43.880001"
+    },
+    "43252853": {
+      "title": "Network Localization of White Matter Hyperintensities Relates to Bradykinesia Severity in Parkinson's Disease.",
+      "reported_at": "2026-12-30T02:24:40.448409"
+    },
+    "43242352": {
+      "title": "Outlier-Based Functional Omics in the Diagnosis of Rare Movement Disorders: Progress and Opportunities.",
+      "reported_at": "2026-12-30T02:24:40.448409"
+    },
+    "43242363": {
+      "title": "Resolving Exome-Negative Myoclonus-Dystonia: A Non-Canonical SGCE Splicing and Multilocus Genetic Variation.",
+      "reported_at": "2026-12-30T02:24:40.448409"
+    },
+    "43231693": {
+      "title": "Temporal interference stimulation: from mechanisms to circuit-based therapeutics.",
+      "reported_at": "2026-12-30T02:24:40.448409"
     }
   }
 }
