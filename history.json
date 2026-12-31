@@ -1,25 +1,5 @@
 {
   "reported_pmids": {
-    "42384870": {
-      "title": "Rituximab versus Ocrelizumab in Newly Diagnosed Relapsing Multiple Sclerosis.",
-      "reported_at": "2026-07-03T23:00:18.881764"
-    },
-    "42384871": {
-      "title": "Advances in Multiple Sclerosis.",
-      "reported_at": "2026-07-03T23:00:18.881764"
-    },
-    "42386505": {
-      "title": "Cancer risk and mortality in patients with multiple sclerosis in Finland: a retrospective population-based cohort study.",
-      "reported_at": "2026-07-03T23:00:18.881764"
-    },
-    "42391599": {
-      "title": "Factors Associated With Disability Improvement and Worsening Independent of Attacks in Patients With AQP4-IgG+ NMOSD and MOGAD: A Multicenter Cohort Study.",
-      "reported_at": "2026-07-03T23:00:18.881764"
-    },
-    "42381479": {
-      "title": "Retinal hyper-reflective foci link retinal and cortical pathology in paediatric multiple sclerosis.",
-      "reported_at": "2026-07-03T23:00:18.881764"
-    },
     "42377084": {
       "title": "Efficacy of digital therapeutic sinCephalea for personalised nutrition versus control for migraine prevention: A 12-week open-label randomised clinical trial.",
       "reported_at": "2026-07-04T22:57:47.579706"
@@ -3059,6 +3039,26 @@
     "43231693": {
       "title": "Temporal interference stimulation: from mechanisms to circuit-based therapeutics.",
       "reported_at": "2026-12-30T02:24:40.448409"
+    },
+    "43239669": {
+      "title": "Intubation in status epilepticus without bilateral tonic-clonic activity at onset: Determinants, timing, and clinical outcomes.",
+      "reported_at": "2026-12-31T02:08:28.506436"
+    },
+    "43257492": {
+      "title": "Pre-seizure fasting duration is associated with neurological outcomes in pediatric febrile convulsive status epilepticus: A prospective multicenter registry study.",
+      "reported_at": "2026-12-31T02:08:28.506436"
+    },
+    "43252539": {
+      "title": "Direct intracranial electroencephalographic evidence for a local breakdown in sleep homeostasis at the human seizure onset zone.",
+      "reported_at": "2026-12-31T02:08:28.506436"
+    },
+    "43245047": {
+      "title": "A scoping review of antiseizure medication clinical guidelines for high- and upper-middle-income countries.",
+      "reported_at": "2026-12-31T02:08:28.506436"
+    },
+    "43244964": {
+      "title": "Long-term seizure outcomes for laser interstitial thermal therapy of refractory mesial temporal lobe epilepsy.",
+      "reported_at": "2026-12-31T02:08:28.506436"
     }
   }
 }
