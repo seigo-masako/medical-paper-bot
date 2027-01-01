@@ -1,25 +1,5 @@
 {
   "reported_pmids": {
-    "42377084": {
-      "title": "Efficacy of digital therapeutic sinCephalea for personalised nutrition versus control for migraine prevention: A 12-week open-label randomised clinical trial.",
-      "reported_at": "2026-07-04T22:57:47.579706"
-    },
-    "41841786": {
-      "title": "Machine learning-based quantification of neurovascular compression for correlation with trigeminal neuralgia pain outcomes.",
-      "reported_at": "2026-07-04T22:57:47.579706"
-    },
-    "42390441": {
-      "title": "Cerebrovascular risk with calcitonin gene-related peptide monoclonal antibodies versus onabotulinumtoxinA in patients with migraine: A real-world pharmacoepidemiologic study in the National Institutes of Health All of Us Research Program.",
-      "reported_at": "2026-07-04T22:57:47.579706"
-    },
-    "42377393": {
-      "title": "Effectiveness and clinical predictors of rimegepant for acute vertigo in vestibular migraine: A real-world cohort study.",
-      "reported_at": "2026-07-04T22:57:47.579706"
-    },
-    "42366792": {
-      "title": "A descending posterior insular pathway drives sensory hypersensitivity in neuropathic pain.",
-      "reported_at": "2026-07-04T22:57:47.579706"
-    },
     "42383536": {
       "title": "Fatigue in Myasthenia Gravis: Recent Advances and Emerging Concepts.",
       "reported_at": "2026-07-05T23:00:34.938765"
@@ -3059,6 +3039,18 @@
     "43244964": {
       "title": "Long-term seizure outcomes for laser interstitial thermal therapy of refractory mesial temporal lobe epilepsy.",
       "reported_at": "2026-12-31T02:08:28.506436"
+    },
+    "43242285": {
+      "title": "Multimodal ageing signatures identify prediagnostic brain ageing and proteomic biomarkers in multiple sclerosis.",
+      "reported_at": "2027-01-01T02:25:40.528302"
+    },
+    "43242290": {
+      "title": "Revisiting IL2 for multiple sclerosis: from peripheral regulatory T cell expansion to CNS-targeted therapy.",
+      "reported_at": "2027-01-01T02:25:40.528302"
+    },
+    "43251692": {
+      "title": "Intra-CSF gene therapy encoding covalently linked HEXA enzyme reverses Sandhoff disease.",
+      "reported_at": "2027-01-01T02:25:40.528302"
     }
   }
 }
